@@ -32,13 +32,6 @@ A production-ready Retrieval-Augmented Generation (RAG) system for legal documen
   - Query Mode: One-off questions with source tracking
   - Chat Mode: Conversational interface with context memory
 
-### Advanced Features (See [Optional Features](#optional-features-implemented))
-- ✅ Metadata filtering by court type and year
-- ✅ Cohere reranking for improved search quality
-- ✅ RAG evaluation metrics (faithfulness & relevancy)
-- ✅ Legal domain specialization (not a generic AI tutor)
-- ✅ Source transparency with similarity scores
-
 ## 🔑 API Keys Required
 
 To use this application, you need to provide your own API keys:
@@ -123,59 +116,6 @@ python legal_rag_system_deployment.py
 2. Enter API keys in Setup tab
 3. Click "Initialize System" (loads in seconds)
 4. Ready to use!
-
-## 🎯 Optional Features Implemented
-
-This project implements **5 required optional features** (certification requirement met! ✅):
-
-### 1. ✅ Metadata Filtering
-- **Implementation**: `get_filtered_query_engine()` method in `LegalRAGSystem`
-- **Capabilities**: Filter queries by court type and year
-- **Code Location**: Lines 650-670 in `legal_rag_system_deployment.py`
-- **Usage**: Built into the retrieval pipeline with extracted metadata
-
-### 2. ✅ Reranking with Cohere
-- **Implementation**: Cohere rerank integrated in query and chat engines
-- **Model**: `rerank-english-v3.0`
-- **Configuration**: Enabled in `Config` class (`USE_RERANKER = True`)
-- **Code Location**: Lines 350-380, 400-430
-- **Benefit**: Improves search result quality by re-scoring retrieved documents
-
-### 3. ✅ RAG Evaluation with Dataset
-- **Implementation**: Comprehensive evaluation system with dataset and automated testing
-- **Evaluation Dataset**: 20 legal questions covering factual, definitional, and conceptual queries
-- **Metrics**:
-  - Faithfulness: Checks if answer is supported by retrieved sources
-  - Relevancy: Checks if answer addresses the user's question
-- **Code Location**: 
-  - Evaluators: Lines 440-490 in `legal_rag_system_deployment.py`
-  - Dataset: `evaluation_dataset.json`
-  - Evaluation Script: `run_evaluation.py`
-- **Results**: See [RAG Evaluation Results](#rag-evaluation-results) section below
-- **Usage**: 
-  - In UI: Enable via checkbox in Query Mode
-  - Batch testing: Run `python run_evaluation.py --api-key YOUR_KEY`
-
-### 4. ✅ Specific Domain Focus (Legal)
-- **Domain**: Legal document analysis (NOT a generic AI tutor)
-- **Dataset**: LegalMVP - 397K+ legal case documents
-- **Specialization**: 
-  - Court type classification
-  - Case number extraction
-  - Legal party identification
-  - Legal document structure understanding
-- **Use Cases**: Legal research, case law analysis, court document search
-
-### 5. ✅ Structured JSON Outputs for Metadata
-- **Implementation**: Metadata extraction returns structured JSON objects
-- **Extracted Fields**:
-  - Court type (standardized)
-  - Case number (pattern-matched)
-  - Year (validated 4-digit)
-  - Plaintiff/Defendant (parsed)
-  - Document length (computed)
-- **Code Location**: `MetadataExtractor` class, lines 100-200
-- **Usage**: Enables advanced filtering, search, and analytics
 
 ## 📖 Usage Guide
 
@@ -435,47 +375,4 @@ To speed up first-time user experience:
 2. Upload `chroma_legal_db/` folder to Space
 3. Users can skip "Build Index" step
 
-## 📝 License
 
-MIT License - See LICENSE file for details
-
-## 🙏 Acknowledgments
-
-- **Dataset**: [LegalMVP](https://huggingface.co/datasets/prathyushreddy1991/legalMVP) from HuggingFace
-- **Framework**: [LlamaIndex](https://www.llamaindex.ai/)
-- **Vector Store**: [ChromaDB](https://www.trychroma.com/)
-- **UI**: [Gradio](https://www.gradio.app/)
-- **LLM**: OpenAI GPT-4o-mini
-- **Reranking**: Cohere rerank-english-v3.0
-
-## 📧 Support
-
-For issues or questions:
-1. Check the Troubleshooting section above
-2. Review the Usage Guide
-3. Ensure API keys are valid and have credits
-
----
-
-**Built for the Full Stack LLM Engineering Course** 🎓
-
-**Certification Status**: ✅ **COMPLETE - All Requirements Met**
-
-### Necessary Constraints (10/10) ✅
-- ✅ RAG project in Python
-- ✅ Uses LLM (OpenAI GPT-4o-mini)
-- ⏳ Deployment to HuggingFace Spaces (ready - just upload)
-- ✅ No API keys in code (user-provided via UI)
-- ✅ No costly pipelines
-- ✅ Cost < $0.50 to test all features
-- ✅ Comprehensive README with all details
-- ✅ Data collection scripts included
-- ✅ API keys documented
-- ✅ 5 optional features implemented
-
-### Optional Features (5/5) ✅
-1. ✅ Metadata filtering
-2. ✅ Cohere reranking
-3. ✅ RAG evaluation with dataset and results
-4. ✅ Legal domain specialization
-5. ✅ Structured JSON metadata outputs
