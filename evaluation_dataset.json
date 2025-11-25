@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What types of courts are mentioned in the legal documents?",
+    "reference_answer": "The documents contain cases from various courts including United States District Courts, United States Courts of Appeals, Supreme Court, State Courts, Bankruptcy Courts, and Tax Courts.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How do courts typically structure their legal opinions?",
+    "reference_answer": "Court opinions typically begin with case information and parties, followed by procedural history, statement of facts, legal issues presented, analysis and reasoning applying law to facts, and conclude with the court's decision and any remedies or orders.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the role of a plaintiff in a legal case?",
+    "reference_answer": "The plaintiff is the party who brings a lawsuit or legal action against another party (the defendant). The plaintiff initiates the case by filing a complaint and has the burden of proving their claims.",
+    "query_type": "definitional",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Explain the difference between civil and criminal cases.",
+    "reference_answer": "Civil cases involve disputes between private parties seeking monetary damages or specific performance, with the plaintiff bearing the burden of proof by preponderance of evidence. Criminal cases involve the government prosecuting individuals for violations of criminal law, with the prosecution required to prove guilt beyond a reasonable doubt.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is summary judgment in legal proceedings?",
+    "reference_answer": "Summary judgment is a court decision made without a full trial when there are no genuine disputes about material facts and one party is entitled to judgment as a matter of law. It allows courts to resolve cases efficiently when trial is unnecessary.",
+    "query_type": "definitional",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are common legal issues in employment cases?",
+    "reference_answer": "Employment cases commonly involve discrimination based on protected characteristics, wrongful termination, wage and hour violations, retaliation for whistleblowing or complaints, breach of employment contracts, and workplace harassment.",
+    "query_type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the appeals process in the U.S. court system?",
+    "reference_answer": "The appeals process allows parties to challenge lower court decisions by filing an appeal with a higher court. The appellate court reviews the record for legal errors, considers written briefs and sometimes oral arguments, and can affirm, reverse, or remand the case. Generally, district court decisions are appealed to circuit courts of appeals, which can be further appealed to the Supreme Court.",
+    "query_type": "conceptual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the statute of limitations?",
+    "reference_answer": "The statute of limitations is a law that sets the maximum time period after an event within which legal proceedings must be initiated. Once the statute of limitations expires, claims can no longer be filed. Different types of cases have different time limits.",
+    "query_type": "definitional",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the main arguments typically presented in civil rights cases?",
+    "reference_answer": "Civil rights cases typically argue violations of constitutional rights or civil rights laws, including equal protection violations, due process deprivations, discrimination based on protected classes, violations of First Amendment rights, and systemic patterns of discriminatory practices. Plaintiffs must demonstrate harm and establish that defendants' actions violated specific legal protections.",
+    "query_type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the burden of proof in civil cases?",
+    "reference_answer": "In civil cases, the burden of proof is typically 'preponderance of the evidence,' meaning the plaintiff must show that it is more likely than not (greater than 50% probability) that their claims are true. This is a lower standard than the 'beyond a reasonable doubt' standard used in criminal cases.",
+    "query_type": "definitional",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is a motion to dismiss and when is it used?",
+    "reference_answer": "A motion to dismiss is a request to the court to dismiss a case without proceeding to trial. It is typically filed early in litigation arguing that even if all facts alleged are true, the plaintiff has no legal basis for their claim, the court lacks jurisdiction, the case is time-barred, or there are other procedural defects.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are typical remedies awarded in legal cases?",
+    "reference_answer": "Legal remedies include monetary damages (compensatory for actual losses, punitive for wrongdoing), injunctive relief (court orders to do or stop doing something), declaratory judgments (declaring rights and obligations), specific performance (requiring contract fulfillment), and restitution (returning parties to pre-dispute status).",
+    "query_type": "factual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the discovery process in litigation?",
+    "reference_answer": "Discovery is the pre-trial phase where parties exchange information and evidence. It includes interrogatories (written questions), requests for documents, depositions (sworn testimony), requests for admissions, and physical or mental examinations when relevant. Discovery ensures both sides have access to relevant facts before trial.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is legal precedent and how does it work?",
+    "reference_answer": "Legal precedent refers to prior court decisions that establish principles or rules applied to similar cases in the future. Under the doctrine of stare decisis, courts generally follow precedents from higher courts in their jurisdiction. Precedent provides consistency and predictability in legal outcomes.",
+    "query_type": "conceptual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the difference between a trial court and an appellate court?",
+    "reference_answer": "Trial courts (like district courts) are where cases are initially heard, evidence is presented, witnesses testify, and factual determinations are made. Appellate courts review trial court decisions for legal errors based on the existing record without hearing new evidence or witnesses, focusing on whether the law was correctly applied.",
+    "query_type": "definitional",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What constitutes breach of contract?",
+    "reference_answer": "Breach of contract occurs when a party fails to perform obligations under a valid contract without legal excuse. Elements include: existence of a valid contract, plaintiff's performance or valid excuse for non-performance, defendant's failure to perform, and resulting damages to the plaintiff.",
+    "query_type": "definitional",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are the key elements of a negligence claim?",
+    "reference_answer": "A negligence claim requires proving four elements: (1) the defendant owed a duty of care to the plaintiff, (2) the defendant breached that duty, (3) the breach actually and proximately caused injury, and (4) the plaintiff suffered actual damages. All four elements must be established.",
+    "query_type": "definitional",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is jurisdiction and why does it matter?",
+    "reference_answer": "Jurisdiction is the court's legal authority to hear and decide a case. It includes subject matter jurisdiction (authority over the type of case) and personal jurisdiction (authority over the parties). Without proper jurisdiction, a court cannot validly decide a case, and decisions may be void.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What are common defenses in legal cases?",
+    "reference_answer": "Common defenses include statute of limitations (claim filed too late), lack of standing (plaintiff not proper party), failure to state a claim (insufficient legal basis), qualified immunity (for government officials), contributory/comparative negligence, assumption of risk, and affirmative defenses like self-defense or consent.",
+    "query_type": "factual",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the role of legal briefs in court proceedings?",
+    "reference_answer": "Legal briefs are written documents submitted to the court presenting a party's legal arguments, relevant facts, applicable law, and supporting authorities. They help judges understand complex issues, analyze legal questions, and make informed decisions. Briefs are especially important in appellate proceedings where oral arguments are limited.",
+    "query_type": "conceptual",
+    "difficulty": "medium"
+  }
+]

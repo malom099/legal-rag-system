@@ -1,0 +1,119 @@
+{
+  "timestamp": "20251124_195649",
+  "dataset_size": 5,
+  "config": {
+    "llm_model": "gpt-4o-mini",
+    "embedding_model": "text-embedding-3-small",
+    "chunk_size": 512,
+    "similarity_top_k": 5,
+    "use_reranker": true
+  },
+  "aggregate_metrics": {
+    "avg_faithfulness": 0.2,
+    "avg_relevancy": 0.8,
+    "successful_evaluations": 5,
+    "total_questions": 5
+  },
+  "detailed_results": [
+    {
+      "question": "What types of courts are mentioned in the legal documents?",
+      "reference_answer": "The documents contain cases from various courts including United States District Courts, United States Courts of Appeals, Supreme Court, State Courts, Bankruptcy Courts, and Tax Courts.",
+      "generated_answer": "The legal documents mention an \"Unknown Court,\" but do not specify any particular types of courts.",
+      "query_type": "factual",
+      "difficulty": "easy",
+      "num_sources": 5,
+      "evaluation": {
+        "faithfulness": {
+          "score": 0.0,
+          "passing": false,
+          "feedback": "NO"
+        },
+        "relevancy": {
+          "score": 0.0,
+          "passing": false,
+          "feedback": "NO"
+        }
+      }
+    },
+    {
+      "question": "How do courts typically structure their legal opinions?",
+      "reference_answer": "Court opinions typically begin with case information and parties, followed by procedural history, statement of facts, legal issues presented, analysis and reasoning applying law to facts, and conclude with the court's decision and any remedies or orders.",
+      "generated_answer": "Courts typically structure their legal opinions by providing a detailed explanation of the reasoning behind their decisions. This includes outlining the relevant facts of the case, the applicable laws or legal principles, and how these elements interact to support the court's conclusion. Additionally, opinions may reference interpretations or rules that guide the court's analysis, ensuring clarity and consistency in the legal reasoning presented.",
+      "query_type": "conceptual",
+      "difficulty": "medium",
+      "num_sources": 5,
+      "evaluation": {
+        "faithfulness": {
+          "score": 0.0,
+          "passing": false,
+          "feedback": "NO"
+        },
+        "relevancy": {
+          "score": 1.0,
+          "passing": true,
+          "feedback": "YES"
+        }
+      }
+    },
+    {
+      "question": "What is the role of a plaintiff in a legal case?",
+      "reference_answer": "The plaintiff is the party who brings a lawsuit or legal action against another party (the defendant). The plaintiff initiates the case by filing a complaint and has the burden of proving their claims.",
+      "generated_answer": "The role of a plaintiff in a legal case is to initiate the lawsuit by filing a complaint against another party, seeking a legal remedy for grievances. The plaintiff must establish the necessary elements of their claim to recover damages or obtain relief under the applicable legal theory.",
+      "query_type": "definitional",
+      "difficulty": "easy",
+      "num_sources": 5,
+      "evaluation": {
+        "faithfulness": {
+          "score": 1.0,
+          "passing": true,
+          "feedback": "YES"
+        },
+        "relevancy": {
+          "score": 1.0,
+          "passing": true,
+          "feedback": "YES"
+        }
+      }
+    },
+    {
+      "question": "Explain the difference between civil and criminal cases.",
+      "reference_answer": "Civil cases involve disputes between private parties seeking monetary damages or specific performance, with the plaintiff bearing the burden of proof by preponderance of evidence. Criminal cases involve the government prosecuting individuals for violations of criminal law, with the prosecution required to prove guilt beyond a reasonable doubt.",
+      "generated_answer": "Civil cases typically involve disputes between individuals or organizations, where one party seeks compensation or specific performance from another. In contrast, criminal cases involve actions that are considered offenses against the state or public, where the government prosecutes an individual for violating laws. The burden of proof is generally higher in criminal cases, requiring the prosecution to establish guilt \"beyond a reasonable doubt,\" while civil cases usually require a \"preponderance of the evidence\" to determine liability.",
+      "query_type": "conceptual",
+      "difficulty": "medium",
+      "num_sources": 5,
+      "evaluation": {
+        "faithfulness": {
+          "score": 0.0,
+          "passing": false,
+          "feedback": "NO"
+        },
+        "relevancy": {
+          "score": 1.0,
+          "passing": true,
+          "feedback": "YES"
+        }
+      }
+    },
+    {
+      "question": "What is summary judgment in legal proceedings?",
+      "reference_answer": "Summary judgment is a court decision made without a full trial when there are no genuine disputes about material facts and one party is entitled to judgment as a matter of law. It allows courts to resolve cases efficiently when trial is unnecessary.",
+      "generated_answer": "Summary judgment is a legal procedure in which a party requests the court to rule in their favor without a full trial, typically on the grounds that there are no disputed issues of material fact. This means that the evidence presented is so clear that there is no need for further examination in court.",
+      "query_type": "definitional",
+      "difficulty": "medium",
+      "num_sources": 5,
+      "evaluation": {
+        "faithfulness": {
+          "score": 0.0,
+          "passing": false,
+          "feedback": "NO"
+        },
+        "relevancy": {
+          "score": 1.0,
+          "passing": true,
+          "feedback": "YES"
+        }
+      }
+    }
+  ]
+}
